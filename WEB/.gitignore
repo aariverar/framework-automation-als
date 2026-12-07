@@ -1,0 +1,5 @@
+node_modules/
+screenshots/
+Evidencias/
+**/__pycache__/
+geckodriver.log
