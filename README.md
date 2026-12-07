@@ -1,4 +1,4 @@
-# Framework de automatizacion MiBanco
+# Framework de automatizacion TSOFT
 
 Este espacio reúne los tres frameworks en un solo proyecto, manteniendo sus
 archivos, configuraciones y dependencias separados:
